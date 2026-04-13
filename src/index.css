@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+/* Your custom styles */
+body {
+  background-color: #f9fafb;
+  color: #111827;
+  font-family: sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
